@@ -1,5 +1,5 @@
 // Keeps the app available with no signal. Change VERSION whenever index.html is updated.
-const VERSION = "hbwf-v2";
+const VERSION = "hbwf-v3";
 const CORE = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./apple-touch-icon.png"];
 
 self.addEventListener("install", (e) => {
